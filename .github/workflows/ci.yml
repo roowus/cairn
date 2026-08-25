@@ -14,10 +14,12 @@ jobs:
         uses: astral-sh/setup-uv@v3
         with:
           enable-cache: true
-      - name: Set up Python
-        run: uv python install 3.13
-      - name: Sync deps
-        run: uv sync --extra dev
+      # Pin the floor from requires-python (3.12), NOT the local .python-version
+      # (3.14). `uv sync` honours .python-version when present, so a bare
+      # `uv python install 3.13` was decorative — CI silently tested on 3.14 and
+      # the >=3.12 floor was never exercised. --python forces the interpreter.
+      - name: Sync deps (lowest supported interpreter)
+        run: uv sync --extra dev --python 3.12
       - name: Lint
         run: uv run ruff check .
       - name: Type-check
