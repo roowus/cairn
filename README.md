@@ -17,7 +17,7 @@ See [how the investigator loop works](docs/architecture/investigator-loop.md).
 ## Status
 
 Phase 1 (MVP): interactive REPL + headless CLI, plugin registry, PydanticAI
-agent, SQLite audit + NetworkX graph, **28 plugins** (free-first OSINT + agentic
+agent, SQLite audit + NetworkX graph, **30 plugins** (free-first OSINT + agentic
 file/shell tools; most free-active by default), live progress output, and an
 entity-extraction pivot layer. STIX output, graph/vector DBs, multi-agent, MCP,
 and REST are designed behind clean seams — see

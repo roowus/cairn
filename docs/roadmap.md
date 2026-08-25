@@ -29,9 +29,11 @@ anti-injection layer* (every result still wrapped in
   fixed, 2 major** — incl. a Layer-B `wrap_untrusted` attribute-bypass closed
   via `_attr_escape`). Real-model `CAIRN_MODE=challenge` smoke **partial** —
   `read_file` verified end-to-end on grok-4.5 (2026-07-28);
-  `run_command`/`scrub_env`/Esc-cancel prompts still pending. Repo
-  total now **187 tests, ruff clean** (the Phase-6 theme foundation added 3 on
-  top of the 184 at review).
+  `run_command`/`scrub_env`/Esc-cancel prompts still pending. Repo total **at
+  that milestone**: 187 tests, ruff clean (the Phase-6 theme foundation added 3
+  on top of the 184 at review). For the live figure run
+  `uv run pytest -q -m "not network"` — per-milestone counts here are historical
+  records and are deliberately not updated.
 
 ## UI overhaul — the live "function like pi" REPL — ✅ DONE
 
@@ -49,7 +51,8 @@ answer + footer) — no vanishing frames, no alt-screen. Built as U1–U6:
 
 Invariant preserved: Rich `Live` and prompt_toolkit never run concurrently. The
 multi-agent `/spawn` + laned view remain (tracked in #2, on the SessionPool
-backend). See [UI overhaul](architecture/ui-overhaul.md). **276 tests, ruff clean.**
+backend). See [UI overhaul](architecture/ui-overhaul.md). (276 tests, ruff clean
+at the U6 milestone.)
 
 ## Evidence model — provenance, confidence, OPSEC, typed assets — ✅ DONE
 
@@ -70,7 +73,7 @@ See [evidence model](architecture/evidence-model.md).
   itself (§3) is the next epic on this substrate.
 - ✅ **Two plugins** — `secret_scan` (48-pattern secret scanner) + `h1_reference`
   (keyless HackerOne reference).
-- ✅ **8 tradecraft skills** — `recon-methodology` + 7 chunked arsenals, Cairn-
+- ✅ **12 tradecraft skills** — `recon-methodology` + 11 chunked arsenals, Cairn-
   adapted (active gated, paid excluded, MIT attributed).
 
 ## 1. The investigative brain (system prompt rewrite) — ✅ DONE

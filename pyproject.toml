@@ -15,7 +15,7 @@ classifiers = [
     "Topic :: Security",
 ]
 dependencies = [
-    # Pinned <3: the streaming UI bridge (interfaces/tui/events.py) maps PydanticAI
+    # Pinned <3: the streaming bridge (orchestration/events.py) maps PydanticAI
     # event classes by name; a 2.x->3.x bump could rename them. Confine all event
     # handling to that one module so a bump is a one-file patch.
     "pydantic-ai>=2.18,<3",

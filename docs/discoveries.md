@@ -272,7 +272,7 @@ so entities are ambient — the brain doesn't spend a turn extracting. The
 
 ## Verified state (as of this writing)
 
-- **28 plugins** including `username_check`, `install_cli`, identity/infra/web/paid/agentic.
+- **30 plugins** including `username_check`, `install_cli`, identity/infra/web/paid/agentic.
 - Unit suite green (`pytest -m "not network"`); ruff clean on main after bug-hunt
   PRs #20–#24 and follow-up #30.
 - Global install: `make install-global` → `cairn` on `PATH`.
